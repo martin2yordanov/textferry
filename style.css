@@ -16,3 +16,4 @@ p, li { color: var(--ink); }
 .muted { color: var(--muted); font-size: 14px; }
 code, kbd { font: 14px ui-monospace, Menlo, monospace; background: rgba(127,127,127,.15); padding: 1px 6px; border-radius: 5px; }
 footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+.button { display: inline-block; background: #c22f74; color: #fff; text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 10px; margin: 8px 0 4px; }
